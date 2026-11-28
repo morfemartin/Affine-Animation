@@ -22,6 +22,7 @@ Paquete de lanzamiento hecho en código para AFFiNE. Es una pieza de portafolio 
 - [AFFiNE a fondo](docs/affine-investigacion.md): investigación del producto.
 - [Efectos y animaciones](docs/efectos.md): lo que demuestra nuestras capacidades.
 - [Proceso de creación](docs/proceso.md): fases, estado y decisiones.
+- [Handoff para agentes](AGENTS.md): contexto y reglas para Codex u otro agente.
 
 ## Estado
 
