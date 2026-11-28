@@ -17,6 +17,8 @@ Paquete de lanzamiento hecho en código para AFFiNE. Es una pieza de portafolio 
 
 - [Estrategia de comunicación](docs/estrategia.md): el marco de la animación.
 - [Guion y storyboard](docs/guion.md): plano a plano.
+- [Funciones del trailer](docs/funciones.md): qué sale sí o sí.
+- [AFFiNE a fondo](docs/affine-investigacion.md): investigación del producto.
 
 ## Estado
 
