@@ -3,15 +3,21 @@
 Versión viva y comentada: https://claude.ai/artifact/Q5aGFQodfehkQ2G5zn9Bs3
 Actualizado con la [estrategia](estrategia.md): el gancho abre con fragmentos dispersos y el texto principal va en inglés.
 
+## De qué trata (propuesta B, pendiente de confirmar)
+
+**Logline:** todo lanzamiento empieza como un caos. En AFFiNE se vuelve un plan en 45 segundos.
+
+La idea que crece en pantalla es el plan de lanzamiento de una startup ficticia (v2.0 de una app inventada). Empieza en notas sueltas y termina en una línea de tiempo con el día del lanzamiento marcado. Doble lectura: el usuario de AFFiNE ve su trabajo organizado; el founder que nos contrata ve su propio lanzamiento.
+
 ## Trailer principal (45 s, 16:9)
 
 | Tiempo | Plano | Qué se ve en pantalla | Texto (EN) |
 | --- | --- | --- | --- |
-| 0–4 s | Gancho | Fragmentos genéricos dispersos (una nota, un boceto, una lista) se atraen hacia el centro. | Ideas don't stay in one shape. |
+| 0–4 s | Gancho | Notas sueltas del lanzamiento ("v2.0?", "launch date?", "demo") flotan dispersas y se atraen hacia el centro. | Ideas don't stay in one shape. |
 | 4–11 s | Documento | Los fragmentos forman un documento que crece solo: títulos, listas, una tabla. | Write. |
 | 11–20 s | El despliegue | La cámara se aleja y el documento se abre en la pizarra infinita. Cada bloque se vuelve tarjeta. | Then go further. |
 | 20–29 s | Pizarra | Tarjetas conectadas, notas adhesivas, un diagrama que se arma en tiempo real. | Draw. |
-| 29–38 s | IA | Panel de AFFiNE AI: "turn this into a plan". Las tarjetas se ordenan en una línea de tiempo. | Plan. |
+| 29–38 s | IA | Panel de AFFiNE AI: "turn this into a plan". Las tarjetas se ordenan en una línea de tiempo que termina en el día del lanzamiento. | Plan. |
 | 38–45 s | Cierre | Zoom out hasta ver todo el espacio. Logo, URL y etiqueta open source. | One space for every shape of an idea. |
 
 El despliegue (11–20 s) es el plano que vende la pieza. No se recorta.
