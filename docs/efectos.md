@@ -24,6 +24,8 @@ Objetivo: que el founder vea en 45 s todo lo que puede pedirnos para su propio l
 | 7 | **Animación escalonada con física (spring)**: ramas del mapa y tarjetas del Kanban entran una tras otra con rebote | Pulido de producto premium | Plan y Ship | 31–40 s |
 | 8 | **Adaptación de formato + subtítulos**: el mismo plano recompuesto para 16:9, 9:16 y 1:1 | El sistema que les ahorra rehacer el video para cada red | Cortes | Paquete |
 
+Cada efecto tiene su ficha detallada en [efectos/](efectos/README.md), con librerías y skills.
+
 ## Reglas de estilo
 
 - **Un solo fondo:** tema claro de AFFiNE en todo el trailer; el oscuro solo en el cierre del logo.
