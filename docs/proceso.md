@@ -29,3 +29,5 @@ Registro vivo del proyecto, de la estrategia a la publicación. Sirve como caso 
 | 28-nov | Efectos: logo, tipografía cinética, morph, cámara 2.5D, zoom de foco, cursor, spring, adaptación de formato. Base: UpWork + estudio Advids 2026. |
 | 28-nov | Widgets con IA ("Make it real" / code artifact) van como clip 2 de 15 s, no en el trailer. |
 | 28-nov | Stack de producción: Remotion + Playwright, con las skills oficiales de Remotion. Una ficha por efecto en docs/efectos/. |
+| 28-nov | Las skills de Remotion quedan guardadas en el repo para todo el equipo. Guía en docs/instalacion.md. |
+| 28-nov | Funciones revisadas en el código de AFFiNE (commit 5488caa). La acción se llama "Brainstorm ideas with mind map" y el Kanban usa Todo / In Progress / Done. Una ficha por función en docs/funciones/. |

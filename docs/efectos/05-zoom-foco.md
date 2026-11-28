@@ -9,7 +9,7 @@
 | Tiempo | Qué pasa |
 | --- | --- |
 | 29,0–30,0 s | Zoom de 1× a 2,2× hacia el menú de IA; el resto pasa a blur de 8 px y 85 % de brillo. |
-| 30,0–31,0 s | Se hace clic en "Generate mind map" (ver ficha 06). |
+| 30,0–31,0 s | Se hace clic en "Brainstorm ideas with mind map" (ver ficha 06). |
 | 31,0–35,0 s | La cámara vuelve a 1,3× para que se vea crecer el mapa mental completo. |
 
 ## Cómo se construye

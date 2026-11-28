@@ -17,7 +17,7 @@ La idea que crece en pantalla es el plan de lanzamiento de una startup ficticia 
 | 4–11 s | Documento | Los fragmentos forman un documento que crece solo; 2 o 3 cursores del equipo escriben a la vez. | Write. |
 | 11–20 s | El despliegue | La cámara se aleja y el documento se abre en la pizarra infinita. Cada bloque se vuelve tarjeta. | Then go further. |
 | 20–29 s | Pizarra | Tarjetas conectadas, notas adhesivas, formas y conectores que se arman en tiempo real. | Draw. |
-| 29–35 s | IA | Se seleccionan las notas, AFFiNE AI → Generate mind map; el mapa "Launch v2.0" crece con 4 ramas. | Plan. |
+| 29–35 s | IA | Se seleccionan las notas, AFFiNE AI → "Brainstorm ideas with mind map"; el mapa "Launch v2.0" crece con 4 ramas. | Plan. |
 | 35–40 s | Kanban | Las ramas se vuelven tabla, la vista pasa a Kanban y las tarjetas van a Done hasta "Launch day · Dec 12". | Ship. |
 | 40–45 s | Cierre | Zoom out hasta ver todo el espacio. Logo, URL y etiqueta open source. | One space for every shape of an idea. |
 
