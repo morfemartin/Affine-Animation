@@ -3,7 +3,7 @@
 Versión viva y comentada: https://claude.ai/artifact/Q5aGFQodfehkQ2G5zn9Bs3
 Actualizado con la [estrategia](estrategia.md): el gancho abre con fragmentos dispersos y el texto principal va en inglés.
 
-## De qué trata (propuesta B, pendiente de confirmar)
+## De qué trata (elegido: lanzamiento de una startup)
 
 **Logline:** todo lanzamiento empieza como un caos. En AFFiNE se vuelve un plan en 45 segundos.
 
