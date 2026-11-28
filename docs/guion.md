@@ -30,7 +30,7 @@ Plantilla: 3 s de título, 10 s de la función, 2 s de cierre con logo.
 | Clip | Función | Qué pasa | Título |
 | --- | --- | --- | --- |
 | 1 | Modo pizarra | Un documento se vuelve lienzo con un clic. | New: your doc, without edges. |
-| 2 | AFFiNE AI | Generate mind map y el mapa se dibuja solo. | New: from notes to plan, instantly. |
+| 2 | AFFiNE AI (Make it real / code artifact) | Se dibuja el boceto de la landing del lanzamiento y la IA la convierte en una página que funciona. | New: sketch it, ship it. |
 
 ## Cortes
 
