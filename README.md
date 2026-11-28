@@ -1,1 +1,23 @@
-# Affine-Animation
+# AFFiNE · Launch Film
+
+Paquete de lanzamiento hecho en código para AFFiNE. Es una pieza de portafolio y un **concepto no oficial, sin afiliación con AFFiNE**. Las marcas pertenecen a sus dueños.
+
+## Qué incluye
+
+| Pieza | Formato | Duración |
+| --- | --- | --- |
+| Trailer principal | 16:9 · 1920×1080 | 45 s |
+| Clip de función: modo pizarra | 16:9 | 15 s |
+| Clip de función: AFFiNE AI | 16:9 | 15 s |
+| Corte vertical | 9:16 · 1080×1920 | 20 s |
+| Corte cuadrado | 1:1 · 1080×1080 | 15 s |
+| Versión en español | 16:9 | 45 s |
+
+## Documentos
+
+- [Estrategia de comunicación](docs/estrategia.md): el marco de la animación.
+- [Guion y storyboard](docs/guion.md): plano a plano.
+
+## Estado
+
+Fase de preproducción: estrategia y guion definidos, animación pendiente.
