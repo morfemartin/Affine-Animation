@@ -7,8 +7,8 @@ Enfoque B: el plan de lanzamiento de una startup ficticia crece en AFFiNE hasta 
 | # | Función | Por qué | Acto | Tiempo |
 | --- | --- | --- | --- | --- |
 | 1 | **Docs ↔ Edgeless** (el mismo contenido como documento y como pizarra) | Es lo único que ni Notion ni Miro hacen solos. Es el plano que vende. | Despliegue | 11–20 s |
-| 2 | **AFFiNE AI** (una sola acción: notas → mapa o plan) | Es el "With AI" de su titular, y lo que espera ver un founder en 2026. | Plan con IA | 29–38 s |
-| 3 | **Database / Kanban dentro del doc** | Convierte el plan en tareas con fechas y cierra la historia en el día del lanzamiento. | Plan con IA → Cierre | 34–40 s |
+| 2 | **AFFiNE AI → Generate mind map** | Es el "With AI" de su titular, y lo que espera ver un founder en 2026. | Plan | 29–35 s |
+| 3 | **Database: Table → Kanban** | Convierte el plan en tareas con fecha y cierra la historia en el día del lanzamiento. | Ship | 35–40 s |
 | 4 | **Edgeless: notas adhesivas, formas y conectores** | Muestra que la pizarra es de verdad, no una imagen. | Draw | 20–29 s |
 | 5 | **Colaboración en tiempo real** (2 o 3 cursores con nombre) | Dice "equipo" sin una sola palabra. Es la startup trabajando junta. | Write | 4–11 s |
 

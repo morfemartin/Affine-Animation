@@ -19,6 +19,7 @@ Paquete de lanzamiento hecho en código para AFFiNE. Es una pieza de portafolio 
 - [Guion y storyboard](docs/guion.md): plano a plano.
 - [Funciones del trailer](docs/funciones.md): qué sale sí o sí.
 - [AFFiNE a fondo](docs/affine-investigacion.md): investigación del producto.
+- [Proceso de creación](docs/proceso.md): fases, estado y decisiones.
 
 ## Estado
 
