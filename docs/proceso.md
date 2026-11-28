@@ -27,3 +27,4 @@ Registro vivo del proyecto, de la estrategia a la publicación. Sirve como caso 
 | 28-nov | Funciones: Docs ↔ Edgeless, AI mind map, Kanban, Edgeless, colaboración en vivo. |
 | 28-nov | El proceso se documenta en este repositorio (no en un tablero de AFFiNE). |
 | 28-nov | Efectos: logo, tipografía cinética, morph, cámara 2.5D, zoom de foco, cursor, spring, adaptación de formato. Base: UpWork + estudio Advids 2026. |
+| 28-nov | Widgets con IA ("Make it real" / code artifact) van como clip 2 de 15 s, no en el trailer. |

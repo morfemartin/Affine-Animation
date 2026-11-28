@@ -23,11 +23,11 @@ Enfoque B: el plan de lanzamiento de una startup ficticia crece en AFFiNE hasta 
 
 Referencias: [AFFiNE AI mind map](https://affine.pro/ai/mind-map-generator), [AFFiNE AI](https://affine.pro/ai).
 
-## Widgets con IA (propuesta para el clip 2)
+## Widgets con IA (clip 2, aprobado 28-nov)
 
 Existe en el código de AFFiNE: el chat de IA tiene una herramienta "code artifact" que genera un mini programa HTML autocontenido (con estilos y scripts) y lo muestra en un panel de vista previa, y en Edgeless está la acción "Make it real", que convierte un boceto en una página funcional. Fuente: `packages/backend/server/src/plugins/copilot/tools/code-artifact.ts` y `packages/frontend/core/src/blocksuite/ai/` en [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE).
 
-Propuesta: usarlo como **clip 2 de 15 s** ("New: sketch it, ship it"). El equipo dibuja el boceto de la landing del lanzamiento, "Make it real" la construye y la vista previa funciona. No entra en el trailer de 45 s para no romper el arco Write → Draw → Plan → Ship.
+Decisión: se usa como **clip 2 de 15 s** ("New: sketch it, ship it"). El equipo dibuja el boceto de la landing del lanzamiento, "Make it real" la construye y la vista previa funciona. No entra en el trailer de 45 s para no romper el arco Write → Draw → Plan → Ship.
 
 ## Solo como texto en el cierre
 
