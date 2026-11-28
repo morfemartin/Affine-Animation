@@ -8,6 +8,7 @@ Registro vivo del proyecto, de la estrategia a la publicación. Sirve como caso 
 | 2 | Guion y storyboard (enfoque B: lanzamiento de una startup) | En revisión | [guion.md](guion.md) | SIG-157 |
 | 3 | Funciones del trailer | Hecho (28-nov) | [funciones.md](funciones.md) | SIG-157 |
 | 4 | Investigación de AFFiNE | Hecho (28-nov) | [affine-investigacion.md](affine-investigacion.md) | — |
+| 4b | Efectos y animaciones sí o sí | En revisión | [efectos.md](efectos.md) | — |
 | 5 | Verificar UI y capturar referencias | Siguiente | `referencias/` | Backlog |
 | 6 | Prueba del despliegue (11–20 s, 16:9 y 9:16) | Pendiente | Video de prueba | Backlog |
 | 7 | Animación del trailer 45 s | Pendiente | Trailer 16:9 | Backlog |
@@ -25,3 +26,4 @@ Registro vivo del proyecto, de la estrategia a la publicación. Sirve como caso 
 | 28-nov | Vía de producción: UI real de AFFiNE grabada por script + cámara y tipografía en código. |
 | 28-nov | Funciones: Docs ↔ Edgeless, AI mind map, Kanban, Edgeless, colaboración en vivo. |
 | 28-nov | El proceso se documenta en este repositorio (no en un tablero de AFFiNE). |
+| 28-nov | Efectos: logo, tipografía cinética, morph, cámara 2.5D, zoom de foco, cursor, spring, adaptación de formato. Base: UpWork + estudio Advids 2026. |
